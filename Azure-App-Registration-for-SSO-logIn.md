@@ -31,5 +31,9 @@ Creating a New Azure App Registration
 
 _**Congratulations**_ you successfully Register your App. 
 
+Now you can ready to integrate Azure SSO login in your application.
+
+****************************************************************** **THANK YOU** ******************************************************************
+
 
 
