@@ -15,8 +15,19 @@ Creating a New Azure App Registration
    <img width="563" alt="image" src="https://github.com/abhikalmegh/azure-sso-login/assets/70816993/9f14e5e0-ce57-4874-8683-76995b4f554b">
 
 5. Enter your App name. (ex- Personal-SSO)
-6. Select options from "Who can use this application or access this API?". (Select Single sign-on option)
+6. Select options from "Who can use this application or access this API?". (Select Single sign-on option for SSO)
 7. In **Redirect URI** section, select Single sign-on option and enter redirect url. (for local add http://localhost:3000 or http://localhost:4200)
+8. Click on **Register** button. App Registration done now.
+
+   <img width="175" alt="image" src="https://github.com/abhikalmegh/azure-sso-login/assets/70816993/0e2898ab-13fb-489c-b089-e7f6f6bdd333">
+
+
+9. Goto Overview page for other details like ClientId, Redirect Url etc.
+10. Click on Authentication and select option shown on image.
+
+    <img width="371" alt="image" src="https://github.com/abhikalmegh/azure-sso-login/assets/70816993/39cfb5f0-442a-4c3d-af2d-44e5d1ad5bd9">
+
+11. 
 
 
 
