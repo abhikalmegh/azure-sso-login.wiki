@@ -99,4 +99,4 @@ Refer below link for integrate Azure B2C authentication in Angular app.
 https://learn.microsoft.com/en-us/azure/active-directory-b2c/enable-authentication-angular-spa-app
 
 
-**************************** END ****************************
+****************************************** **THANK YOU** ******************************************
