@@ -27,7 +27,9 @@ Creating a New Azure App Registration
 
     <img width="371" alt="image" src="https://github.com/abhikalmegh/azure-sso-login/assets/70816993/39cfb5f0-442a-4c3d-af2d-44e5d1ad5bd9">
 
-11. 
+11. And click on **Save** button.
+
+Congratulations you successfully Register your App. 
 
 
 
