@@ -33,7 +33,7 @@ _**Congratulations**_ you successfully Register your App.
 
 Now you can ready to integrate Azure SSO login in your application.
 
-************************************* **THANK YOU** *************************************
+****************************************** **THANK YOU** ******************************************
 
 
 
